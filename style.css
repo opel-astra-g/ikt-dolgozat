@@ -10,7 +10,7 @@ body {
 main {
     display: grid;
     background-color: white;
-    max-width: 1000px;
+    max-width: 1300px;
     margin: auto;
     grid-template-columns: 1fr 2fr;
     grid-template-areas: 
@@ -28,6 +28,9 @@ header
 aside 
 {
     grid-area: as;
+    border: 2px solid darkgrey;
+    margin-right: 10px;
+    border-radius: 5px;
 }
 article 
 {
@@ -66,4 +69,28 @@ a:hover
 img
 {
     width: 100%;
+}
+.specko_kep
+{
+    padding: 1px;
+    border: 2px solid darkgrey;
+    border-radius: 5px;
+}
+.egydiv
+{
+    margin:10px;
+}
+.masikdiv
+{
+    border: 2px solid darkgrey;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+h2
+{
+    background-color: lightgray;
+    color: green;
+    border-bottom: 2px solid darkgray;
+    padding:5px;
+    margin-bottom: 50px;
 }
