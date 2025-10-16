@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,12 +9,25 @@
             padding: 0px;
             margin: 0px;
         }
-        img {
+        .elso {
             width: 100%;
+        }
+        .masodik {
+            width: 0%;
+        }
+        @media screen and (max-width:650px)
+        {
+            .elso {
+                width: 0%;
+            }
+            .masodik {
+                width: 100%;
+            }
         }
     </style>
 </head>
 <body>
-    <img src="forrasok/index_minta.png" alt="ez is jó?">
+    <img src="forrasok/index_minta.png" alt="ez is jó?" class="elso">
+    <img src="forrasok/teszt_minta.png" alt="hát reszponzivnak is lennie kell" class="masodik">
 </body>
 </html>
