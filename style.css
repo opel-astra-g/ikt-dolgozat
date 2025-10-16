@@ -41,7 +41,10 @@ article
 }
 .articlemormot
 {
-    
+    grid-template-columns: 1fr;
+}
+li {
+    margin-left: 40px;
 }
 footer 
 {
