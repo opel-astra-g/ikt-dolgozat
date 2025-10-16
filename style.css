@@ -31,12 +31,17 @@ aside
     border: 2px solid darkgrey;
     margin-right: 10px;
     border-radius: 5px;
+    padding: 5px;
 }
 article 
 {
     grid-area: ar;
     grid-template-columns: 1fr 1fr;
     display: grid;
+}
+.articlemormot
+{
+    
 }
 footer 
 {
@@ -60,6 +65,8 @@ a
 }
 footer {
     grid-area: f;
+    text-align: center;
+    color: green;
 }
 a:hover
 {
@@ -86,6 +93,9 @@ img
     margin-left: 10px;
     border-radius: 5px;
 }
+.masikdiv p {
+    text-align: justify;
+}
 h2
 {
     background-color: lightgray;
@@ -93,4 +103,34 @@ h2
     border-bottom: 2px solid darkgray;
     padding:5px;
     margin-bottom: 50px;
+}
+p
+{
+    margin: 10px;
+}
+
+@media screen and (max-width:650px) {
+    main {
+        grid-template-areas: 
+        "h h"
+        "n n"
+        "ar ar"
+        "as as"
+        "f f";
+        padding: 15px;
+    }
+    article {
+        grid-template-columns: 1fr;
+    }   
+    .masikdiv {
+        margin: 0px;
+        margin-bottom: 10px;
+    }
+    aside {
+        margin: 0px;
+    }
+    nav {
+        grid-template-columns: 1fr;
+        display: grid;
+    }
 }
